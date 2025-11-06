@@ -1,0 +1,20 @@
+=== Performance Comparison (2025-11-06 20:47:36) ===
+
+
+O0 → O1
+  Cycles: 4103875584.0 → 2716546031.0  (-33.81%)
+  Secondes: 1.1421 → 0.756011  (-33.81%)
+  Cycles par Instruction: 9.5439 → 6.31755  (-33.81%)
+  Instructions par Cycle: 0.104779 → 0.158289  (+51.07%)
+
+O1 → O2
+  Cycles: 2716546031.0 → 961437131.0  (-64.61%)
+  Secondes: 0.756011 → 0.267567  (-64.61%)
+  Cycles par Instruction: 6.31755 → 2.2359  (-64.61%)
+  Instructions par Cycle: 0.158289 → 0.447247  (+182.55%)
+
+O2 → O3
+  Cycles: 961437131.0 → 1114157430.0  (+15.88%)
+  Secondes: 0.267567 → 0.310069  (+15.88%)
+  Cycles par Instruction: 2.2359 → 2.59106  (+15.88%)
+  Instructions par Cycle: 0.447247 → 0.385942  (-13.71%)

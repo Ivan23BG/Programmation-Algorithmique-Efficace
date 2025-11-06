@@ -1,0 +1,6 @@
+Somme des elements du tableau = 530947371
+Cycles                 : 	2716546031
+Secondes               : 	0.756011
+Millisecondes          : 	756.011
+Cycles par Instruction : 	6.31755
+Instructions par Cycle : 	0.158289
